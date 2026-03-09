@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: rgb(8, 145, 178);
+  --color-brand-deep-blue: rgb(6, 116, 143); /* Slightly darker version for deep blue */
+  --color-brand-beige: #E1D7C6;
+  --color-brand-chino: #cdc2a5;
+  --color-brand-gray: #5B5B5F;
+  --color-brand-jumbo: #818286;
+  
+  /* Mapping to existing names for compatibility or updating them */
+  --color-anandam-blue: rgb(8, 145, 178);
+  --color-anandam-orange: rgb(6, 116, 143); /* Replacing orange with the secondary blue */
+  --color-anandam-bg: #E1D7C6;
+  --color-anandam-text: #5B5B5F;
+  
+  --font-sans: 'Plus Jakarta Sans', 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Playfair Display', serif;
+}
+
+@layer base {
+  body {
+    @apply bg-anandam-bg text-anandam-text;
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "SEVA Card - Anandam",
+  "description": "Digital membership and validation system for anandam.live platform featuring QR-based verification and admin analytics.",
+  "requestFramePermissions": ["camera"]
+}
